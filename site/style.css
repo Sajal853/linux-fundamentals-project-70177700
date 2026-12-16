@@ -180,12 +180,13 @@ h1 .grad {
   color: #dce5ff;
   animation: chip 5s ease-in-out infinite;
 }
-.chip1 { top: 40px; right: -8px; }
-.chip2 { bottom: 44px; left: -20px; animation-delay: -2s; }
+.chip1 { top: -22px; right: -34px; z-index: 2; }
+.chip2 { bottom: -22px; left: -34px; z-index: 2; animation-delay: -2s; }
 @keyframes chip { 50% { transform: translateY(-10px); } }
 
 /* ---------- Content sections (inner pages) ---------- */
 section { padding: 150px 0 95px; }
+.hero + section, section + section { padding-top: 30px; }
 .kicker {
   font-family: "DM Mono", Consolas, monospace;
   font-size: 0.7rem;
