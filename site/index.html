@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="cursor-glow"></div>
 <header>
   <nav class="nav">
     <a class="brand" href="index.html">ALTAFA<b>✳</b></a>
@@ -96,5 +97,13 @@
   <span>© Altafa Tul Nisa</span>
   <span>Designed with curiosity · Built with intention · Deployed on AWS EC2 with Docker</span>
 </footer>
+<script>
+// Cursor glow: a soft light that follows the mouse pointer
+const glow = document.getElementById('cursor-glow');
+window.addEventListener('pointermove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+}, { passive: true });
+</script>
 </body>
 </html>

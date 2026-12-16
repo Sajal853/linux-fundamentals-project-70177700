@@ -309,3 +309,15 @@ footer {
   section { padding: 120px 0 70px; }
   .contact { align-items: flex-start; flex-direction: column; padding: 25px; }
 }
+
+/* Soft light that follows the cursor */
+#cursor-glow {
+  position: fixed;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(circle, rgba(117, 240, 223, 0.09), transparent 68%);
+  transform: translate(-50%, -50%);
+}
