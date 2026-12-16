@@ -4,63 +4,53 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About | Altafa Tul Nisa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>Altafa Tul Nisa</h1>
-  <p>BS Robotics &amp; Artificial Intelligence, 4th Semester</p>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
+  <nav class="nav">
+    <a class="brand" href="index.html">ALTAFA<b>✳</b></a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a class="nav-cta" href="contact.html">Let's connect ↗</a>
+    </div>
   </nav>
 </header>
-<main>
-  <span class="kicker">01 / The person behind the projects</span>
-  <h2>Engineering curiosity into real-world skills.</h2>
-  <p>A student mindset with a practical approach: experiment, understand the system, document the result, and make it better.</p>
-  <p>I'm currently pursuing a <strong>BS in Robotics and Artificial Intelligence</strong> at the University of Lahore. Alongside my university studies, I'm building a foundation in the tools and systems that help software run reliably beyond a personal computer.</p>
-  <p>My current focus includes Linux administration, Docker-based deployment, AWS EC2, Bash automation and foundational server security. I enjoy hands-on labs because they turn technical concepts into skills I can explain, test and improve.</p>
-  <div class="card">
-    <p><strong>"I don't just want to understand how technology works. I want to build it, deploy it, and understand what keeps it running."</strong></p>
-    <p>— Altafa Tul Nisa · Learning philosophy</p>
-  </div>
-  <span class="kicker">02 / Technical toolkit</span>
-  <h2>Tools I'm learning to master.</h2>
-  <p>A growing toolkit shaped by coursework, self-learning and hands-on practice.</p>
-  <div class="card">
-    <h3>Linux &amp; system administration</h3>
-    <p>Command-line workflows, users, permissions, services, logs and server maintenance.</p>
-    <ul class="badges"><li>Ubuntu</li><li>Bash</li><li>SSH</li></ul>
-  </div>
-  <div class="card">
-    <h3>Containers &amp; deployment</h3>
-    <p>Building Docker images and running a containerized nginx website.</p>
-    <ul class="badges"><li>Docker</li><li>nginx</li><li>HTTP</li></ul>
-  </div>
-  <div class="card">
-    <h3>Cloud fundamentals</h3>
-    <p>Deploying a web project on an AWS EC2 Ubuntu virtual server.</p>
-    <ul class="badges"><li>AWS EC2</li><li>Ubuntu</li></ul>
-  </div>
-  <div class="card">
-    <h3>Automation</h3>
-    <p>Writing shell scripts and scheduling repeatable operational tasks.</p>
-    <ul class="badges"><li>Cron</li><li>Shell scripts</li></ul>
-  </div>
-  <div class="card">
-    <h3>Security fundamentals</h3>
-    <p>SSH configuration, firewall rules, permissions and security auditing.</p>
-    <ul class="badges"><li>UFW</li><li>Lynis</li><li>Hardening</li></ul>
-  </div>
-  <div class="card">
-    <h3>Robotics &amp; AI</h3>
-    <p>Developing my academic foundation in intelligent and real-world systems.</p>
-    <ul class="badges"><li>BSRAI</li><li>Engineering</li></ul>
-  </div>
+<main class="wrap">
+  <section class="reveal">
+    <span class="kicker">01 / The person behind the projects</span>
+    <h2>Engineering curiosity<br>into real-world skills.</h2>
+    <p class="section-desc">A student mindset with a practical approach: experiment, understand the system, document the result, and make it better.</p>
+    <div class="about-grid">
+      <div class="glass about-copy">
+        <p>I'm currently pursuing a <strong>BS in Robotics and Artificial Intelligence</strong> at the University of Lahore. Alongside my university studies, I'm building a foundation in the tools and systems that help software run reliably beyond a personal computer.</p>
+        <p>My current focus includes Linux administration, Docker-based deployment, AWS EC2, Bash automation and foundational server security. I enjoy hands-on labs because they turn technical concepts into skills I can explain, test and improve.</p>
+      </div>
+      <div class="glass quote">
+        <p>"I don't just want to understand how technology works. I want to build it, deploy it, and understand what keeps it running."</p>
+        <small>— Altafa Tul Nisa · Learning philosophy</small>
+      </div>
+    </div>
+    <span class="kicker">02 / Technical toolkit</span>
+    <h2>Tools I'm learning to master.</h2>
+    <p class="section-desc">A growing toolkit shaped by coursework, self-learning and hands-on practice.</p>
+    <div class="skills">
+      <article class="glass skill"><h3>⌘ Linux &amp; system administration</h3><p>Command-line workflows, users, permissions, services, logs and server maintenance.</p><ul class="tags"><li class="tag">Ubuntu</li><li class="tag">Bash</li><li class="tag">SSH</li></ul></article>
+      <article class="glass skill"><h3>▣ Containers &amp; deployment</h3><p>Building Docker images and running a containerized nginx website.</p><ul class="tags"><li class="tag">Docker</li><li class="tag">nginx</li><li class="tag">HTTP</li></ul></article>
+      <article class="glass skill"><h3>☁ Cloud fundamentals</h3><p>Deploying a web project on an AWS EC2 Ubuntu virtual server.</p><ul class="tags"><li class="tag">AWS EC2</li><li class="tag">Ubuntu</li></ul></article>
+      <article class="glass skill"><h3>⚙ Automation</h3><p>Writing shell scripts and scheduling repeatable operational tasks.</p><ul class="tags"><li class="tag">Cron</li><li class="tag">Shell scripts</li></ul></article>
+      <article class="glass skill"><h3>◇ Security fundamentals</h3><p>SSH configuration, firewall rules, permissions and security auditing.</p><ul class="tags"><li class="tag">UFW</li><li class="tag">Lynis</li><li class="tag">Hardening</li></ul></article>
+      <article class="glass skill"><h3>✳ Robotics &amp; AI</h3><p>Developing my academic foundation in intelligent and real-world systems.</p><ul class="tags"><li class="tag">BSRAI</li><li class="tag">Engineering</li></ul></article>
+    </div>
+  </section>
 </main>
-<footer><p>© Altafa Tul Nisa · Designed with curiosity, built with intention · Deployed on AWS EC2 with Docker</p></footer>
+<footer class="wrap">
+  <span>© Altafa Tul Nisa</span>
+  <span>Designed with curiosity · Built with intention · Deployed on AWS EC2 with Docker</span>
+</footer>
 </body>
 </html>

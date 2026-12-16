@@ -4,52 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Home | Altafa Tul Nisa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>Altafa Tul Nisa</h1>
-  <p>BS Robotics &amp; Artificial Intelligence, 4th Semester</p>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
+  <nav class="nav">
+    <a class="brand" href="index.html">ALTAFA<b>✳</b></a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a class="nav-cta" href="contact.html">Let's connect ↗</a>
+    </div>
   </nav>
 </header>
-<main>
-  <span class="pill">4TH SEMESTER · UNIVERSITY OF LAHORE</span>
-  <h2>Curious mind. Building what's next.</h2>
-  <p>I'm <strong>Altafa Tul Nisa</strong>, a BS Robotics and Artificial Intelligence student exploring the intersection of intelligent systems and modern infrastructure. I learn by building — from Linux environments and Docker deployments to cloud-hosted projects and automation.</p>
-  <p>
-    <a class="btn primary" href="projects.html">Explore my work</a>
-    <a class="btn" href="https://github.com/Sajal853">GitHub profile</a>
-  </p>
-  <div class="card profile">
-    <p class="kicker">ENGINEERING / PROFILE_01 · ● ONLINE</p>
-    <img src="images/profile.svg" alt="Altafa Tul Nisa portfolio graphic" width="160">
-    <h3>Altafa Tul Nisa</h3>
-    <p>Robotics &amp; Artificial Intelligence</p>
-    <div class="stats">
-      <div class="stat"><b>04</b><span>SEMESTER</span></div>
-      <div class="stat"><b>UOL</b><span>UNIVERSITY</span></div>
-      <div class="stat"><b>∞</b><span>LEARNING</span></div>
+<main class="wrap">
+  <div class="hero">
+    <div class="reveal">
+      <span class="pill"><i class="pulse"></i> 4TH SEMESTER · UNIVERSITY OF LAHORE</span>
+      <h1>Curious mind.<br><span class="grad">Building what's next.</span></h1>
+      <p class="intro">I'm <strong>Altafa Tul Nisa</strong>, a BS Robotics and Artificial Intelligence student exploring the intersection of intelligent systems and modern infrastructure. I learn by building — from Linux environments and Docker deployments to cloud-hosted projects and automation.</p>
+      <div class="buttons">
+        <a class="btn primary" href="projects.html">Explore my work ↗</a>
+        <a class="btn" href="https://github.com/Sajal853">⌘ GitHub profile</a>
+      </div>
     </div>
-    <p>
-      <span class="pill">Linux · Docker · AWS</span>
-      <span class="pill">Build / Deploy / Improve</span>
-    </p>
+    <div class="visual reveal">
+      <div class="orb"></div>
+      <div class="profile-card">
+        <div class="card-top"><span>ENGINEERING / PROFILE_01</span><span>● ONLINE</span></div>
+        <div class="avatar">
+          <img src="images/profile.svg" alt="Altafa Tul Nisa portfolio graphic" width="125">
+        </div>
+        <h3>Altafa Tul Nisa</h3>
+        <p>Robotics &amp; Artificial Intelligence</p>
+        <div class="statrow">
+          <div class="stat"><b>04</b><span>SEMESTER</span></div>
+          <div class="stat"><b>UOL</b><span>UNIVERSITY</span></div>
+          <div class="stat"><b>∞</b><span>LEARNING</span></div>
+        </div>
+      </div>
+      <div class="float-chip chip1">⌘ Linux · Docker · AWS</div>
+      <div class="float-chip chip2">✧ Build / Deploy / Improve</div>
+    </div>
   </div>
-  <h3>Skills</h3>
-  <ul class="badges">
-    <li>Linux</li>
-    <li>Bash</li>
-    <li>Git and GitHub</li>
-    <li>Docker</li>
-    <li>Python</li>
-    <li>AWS EC2</li>
-  </ul>
 </main>
-<footer><p>© Altafa Tul Nisa · Designed with curiosity, built with intention · Deployed on AWS EC2 with Docker</p></footer>
+<footer class="wrap">
+  <span>© Altafa Tul Nisa</span>
+  <span>Designed with curiosity · Built with intention · Deployed on AWS EC2 with Docker</span>
+</footer>
 </body>
 </html>
